@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>Login | CVTS local purchase tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="login">
+<header class="bar-top"><div><span class="brand">Local purchase tracker<small>CVTS department</small></span></div></header>
+<main>
+<h3 id="title">Login</h3>
+<p id="lead"></p>
+<div id="box">
+<form id="f" autocomplete="on">
+<label class="wide">Password<input id="pw" type="password" required minlength="1" autofocus></label>
+<label class="wide" id="cf" hidden>Confirm password<input id="pw2" type="password" minlength="8" autocomplete="new-password"></label>
+<button class="go wide" id="go">Unlock</button>
+</form>
+<p id="warn" class="note" hidden>There is no “forgot password” option: the data is encrypted with this password, so nobody (including the developer) can recover it if it is lost. Write the password down somewhere safe.</p>
+<details id="reset" hidden><summary>Forgot the password?</summary>
+<p>The only way back in is to erase everything saved on this device and start again.</p>
+<label>Type ERASE to confirm<input id="sure" autocomplete="off"></label>
+<button type="button" id="erase" class="line">Erase all data on this device</button>
+</details>
+</div>
+<p id="msg" role="status"></p>
+</main>
+<footer>CVTS department · Local purchase tracker</footer>
+<script src="auth.js"></script>
+</body>
+</html>

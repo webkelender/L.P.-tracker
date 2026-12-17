@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>Form tracking | CVTS local purchase tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="track">
+<header class="bar-top"><div><a class="brand" href="index.html">Local purchase tracker<small>CVTS department</small></a><nav class="links" aria-label="Pages"><a href="index.html">Add forms</a><a href="patients.html">Patients</a><a href="bulk-update.html">Bulk update</a><a href="tracking.html" aria-current="page">Form tracking</a><a href="completed.html">Completed forms</a><a href="steps.html">Edit steps</a><a href="account.html">Account</a><a href="login.html?lock=1">Lock</a></nav><a class="menu-link" href="menu.html">☰ Menu</a></div></header>
+<main>
+<h3 id="title">Form tracking</h3>
+<p id="sum"></p>
+<div id="home"></div>
+<div class="tools" id="tools" hidden><input id="q" placeholder="Name or reg. no." aria-label="Search by name or registration number"><select id="f" aria-label="Filter by step"></select></div>
+<p id="msg" role="status"></p>
+<div id="list"></div>
+</main>
+<footer>CVTS department · Local purchase tracker</footer>
+<script src="auth.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
